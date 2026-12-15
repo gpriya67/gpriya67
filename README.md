@@ -22,7 +22,7 @@
 - 🚀 Developed a full-stack project called **FoodWise**.
 - 💡 Interested in building responsive and user-friendly applications.
 - 🤝 Looking to collaborate on Full Stack Development projects.
-- 📫- 📫 Email: [priyagangadharan01@gmail.com](mailto:priyagangadharan01@gmail.com)
+- 📫 Email: [priyagangadharan01@gmail.com](mailto:priyagangadharan01@gmail.com)
 
 <p>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=priyagangadharan01@gmail.com" target="_blank">
